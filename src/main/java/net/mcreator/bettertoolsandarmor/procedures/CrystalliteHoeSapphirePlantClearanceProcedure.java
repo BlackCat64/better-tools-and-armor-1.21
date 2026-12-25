@@ -43,11 +43,11 @@ public class CrystalliteHoeSapphirePlantClearanceProcedure {
 		if (blockstate.is(BlockTags.create(ResourceLocation.parse("better_tools:plants")))
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.create(ResourceLocation.parse("better_tools:plant_clearance_tools"))) && !entity.isShiftKeyDown()) {
 			i_x = -2;
-			for (int index186 = 0; index186 < 5; index186++) {
+			for (int _i1 = 0; _i1 < 5; _i1++) {
 				i_y = -2;
-				for (int index187 = 0; index187 < 5; index187++) {
+				for (int _i2 = 0; _i2 < 5; _i2++) {
 					i_z = -2;
-					for (int index188 = 0; index188 < 5; index188++) {
+					for (int _i3 = 0; _i3 < 5; _i3++) {
 						if ((world.getBlockState(BlockPos.containing(x + i_x, y + i_y, z + i_z))).is(BlockTags.create(ResourceLocation.parse("better_tools:plants")))) {
 							if (entity instanceof Player _plr ? _plr.getAbilities().instabuild : false) {
 								world.destroyBlock(BlockPos.containing(x + i_x, y + i_y, z + i_z), false);

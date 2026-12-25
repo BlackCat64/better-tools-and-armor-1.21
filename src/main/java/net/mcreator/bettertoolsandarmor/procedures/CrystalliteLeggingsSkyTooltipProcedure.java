@@ -36,7 +36,7 @@ public class CrystalliteLeggingsSkyTooltipProcedure {
 		if (itemstack.getItem() == BetterToolsModItems.CRYSTALLITE_ARMOR_SKY_LEGGINGS.get()) {
 			replaceLine = GetTooltipLineContainingProcedure.execute("% Gravity", tooltip);
 			if (replaceLine >= 0) {
-				ReplaceTooltipLineWithComponentProcedure.execute(Component.literal((tooltip.get((int) replaceLine).getString())).withStyle(ChatFormatting.BLUE), replaceLine, tooltip);
+				ReplaceTooltipLineWithComponentProcedure.execute(Component.literal(tooltip.get((int) replaceLine).getString()).withStyle(ChatFormatting.BLUE), replaceLine, tooltip);
 			}
 		}
 	}

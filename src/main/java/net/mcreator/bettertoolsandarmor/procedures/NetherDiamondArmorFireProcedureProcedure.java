@@ -48,7 +48,7 @@ public class NetherDiamondArmorFireProcedureProcedure {
 		double i = 0;
 		double time = 0;
 		if (IsWearingArmorTagProcedure.execute(entity, "better_tools:flaming_armor") && entity.isOnFire() && !(entity instanceof LivingEntity _livEnt1 && _livEnt1.hasEffect(MobEffects.FIRE_RESISTANCE))) {
-			for (int index145 = 0; index145 < 4; index145++) {
+			for (int _i1 = 0; _i1 < 4; _i1++) {
 				if ((entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(new Object() {
 					public static EquipmentSlot armorSlotByIndex(int _slotindex) {
 						for (EquipmentSlot _slot : EquipmentSlot.values()) {
@@ -113,7 +113,7 @@ public class NetherDiamondArmorFireProcedureProcedure {
 						_vars.markSyncDirty();
 					}
 					i = 0;
-					for (int index146 = 0; index146 < 4; index146++) {
+					for (int _i1 = 0; _i1 < 4; _i1++) {
 						if ((entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(new Object() {
 							public static EquipmentSlot armorSlotByIndex(int _slotindex) {
 								for (EquipmentSlot _slot : EquipmentSlot.values()) {

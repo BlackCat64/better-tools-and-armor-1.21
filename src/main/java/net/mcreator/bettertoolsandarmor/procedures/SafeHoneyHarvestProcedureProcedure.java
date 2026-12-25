@@ -54,7 +54,7 @@ public class SafeHoneyHarvestProcedureProcedure {
 				if (_bs.getBlock().getStateDefinition().getProperty("honey_level") instanceof IntegerProperty _integerProp && _integerProp.getPossibleValues().contains(_value))
 					world.setBlock(_pos, _bs.setValue(_integerProp, _value), 3);
 			}
-			for (int index76 = 0; index76 < 3; index76++) {
+			for (int _i1 = 0; _i1 < 3; _i1++) {
 				if (world instanceof ServerLevel _level) {
 					ItemEntity entityToSpawn = new ItemEntity(_level, (x + 0.5 + direction.getStepX()), y, (z + 0.5 + direction.getStepZ()), new ItemStack(Items.HONEYCOMB));
 					entityToSpawn.setPickUpDelay(10);

@@ -34,7 +34,7 @@ public class WardenStaffSonicBoomProcedure {
 		Vec3 look_vec = Vec3.ZERO;
 		look_vec = entity.getEyePosition();
 		range = 10 + 3 * itemstack.getEnchantmentLevel(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(ResourceKey.create(Registries.ENCHANTMENT, ResourceLocation.parse("better_tools:ensorcellation"))));
-		for (int index215 = 0; index215 < (int) range; index215++) {
+		for (int _i1 = 0; _i1 < (int) range; _i1++) {
 			look_vec = look_vec.add((entity.getLookAngle()));
 			if (world.getBlockState(BlockPos.containing(look_vec.x(), look_vec.y(), look_vec.z())).canOcclude()) {
 				has_passed_through_wall = true;

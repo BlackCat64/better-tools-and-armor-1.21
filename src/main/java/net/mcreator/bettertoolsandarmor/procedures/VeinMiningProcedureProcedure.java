@@ -17,11 +17,11 @@ public class VeinMiningProcedureProcedure {
 		BlockState block = Blocks.AIR.defaultBlockState();
 		if (recursion_depth < 6) {
 			x_offset = 0;
-			for (int index84 = 0; index84 < 3; index84++) {
+			for (int _i1 = 0; _i1 < 3; _i1++) {
 				y_offset = 0;
-				for (int index85 = 0; index85 < 3; index85++) {
+				for (int _i2 = 0; _i2 < 3; _i2++) {
 					z_offset = 0;
-					for (int index86 = 0; index86 < 3; index86++) {
+					for (int _i3 = 0; _i3 < 3; _i3++) {
 						if (!(x_offset == 0 && y_offset == 0 && z_offset == 0) && (world.getBlockState(BlockPos.containing(x + x_offset, y + y_offset, z + z_offset))).getBlock() == blockstate.getBlock()) {
 							BreakBlockWithPickaxeProcedure.execute(world, x + x_offset, y + y_offset, z + z_offset, blockstate, entity);
 							count = count + 1;

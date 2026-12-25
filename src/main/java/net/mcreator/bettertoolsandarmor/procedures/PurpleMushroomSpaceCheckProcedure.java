@@ -11,11 +11,11 @@ public class PurpleMushroomSpaceCheckProcedure {
 		double sz = 0;
 		sx = -2;
 		found = false;
-		for (int index6 = 0; index6 < 5; index6++) {
+		for (int _i1 = 0; _i1 < 5; _i1++) {
 			sy = 0;
-			for (int index7 = 0; index7 < 9; index7++) {
+			for (int _i2 = 0; _i2 < 9; _i2++) {
 				sz = -2;
-				for (int index8 = 0; index8 < 5; index8++) {
+				for (int _i3 = 0; _i3 < 5; _i3++) {
 					if (world.getBlockState(BlockPos.containing(x + sx, y + sy, z + sz)).canOcclude()) {
 						found = true;
 					}

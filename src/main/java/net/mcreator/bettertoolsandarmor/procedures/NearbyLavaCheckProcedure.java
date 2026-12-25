@@ -13,9 +13,9 @@ public class NearbyLavaCheckProcedure {
 		x_iterator = x - 2;
 		y_iterator = y - 2;
 		z_iterator = z - 2;
-		for (int index52 = 0; index52 < 5; index52++) {
-			for (int index53 = 0; index53 < 5; index53++) {
-				for (int index54 = 0; index54 < 5; index54++) {
+		for (int _i1 = 0; _i1 < 5; _i1++) {
+			for (int _i2 = 0; _i2 < 5; _i2++) {
+				for (int _i3 = 0; _i3 < 5; _i3++) {
 					if ((world.getBlockState(BlockPos.containing(x_iterator, y_iterator, z_iterator))).getBlock() == Blocks.LAVA || (world.getBlockState(BlockPos.containing(x_iterator, y_iterator, z_iterator))).getBlock() == Blocks.AIR) {
 						found = true;
 					}

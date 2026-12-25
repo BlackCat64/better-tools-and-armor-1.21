@@ -45,16 +45,11 @@ public class SharpnessTooltipProcedure {
 			tooltipLine = GetTooltipLineContainingProcedure.execute("Attack Damage", tooltip);
 			if (tooltipLine >= 0) {
 				tooltipText = tooltip.get((int) tooltipLine).getString();
-				String _splitContent14 = Pattern.quote(" ");
-				String _toSplit14 = tooltipText;
-				String[] _array14 = _toSplit14.split(_splitContent14);
-				if (_array14.length != 0) {
-					for (String stringiterator : _array14) {
-						try {
-							damage = Integer.parseInt(stringiterator);
-							break;
-						} catch (Exception _exception) {
-						}
+				for (String stringiterator : tooltipText.split(Pattern.quote(" "))) {
+					try {
+						damage = Integer.parseInt(stringiterator);
+						break;
+					} catch (Exception _exception) {
 					}
 				}
 				if (damage > 0) {

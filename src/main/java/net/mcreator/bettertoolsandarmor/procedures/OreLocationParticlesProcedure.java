@@ -18,7 +18,7 @@ public class OreLocationParticlesProcedure {
 		dy = (y2 - y) / distance;
 		dz = (z2 - z) / distance;
 		if (distance > 0) {
-			for (int index66 = 0; index66 < (int) Math.floor(distance); index66++) {
+			for (int _i1 = 0; _i1 < (int) Math.floor(distance); _i1++) {
 				if (world instanceof ServerLevel _level)
 					_level.sendParticles((SimpleParticleType) (BetterToolsModParticleTypes.ORE_LOCATION_PARTICLE.get()), (x + i * dx), (y + i * dy), (z + i * dz), 3, 0.02, 0.02, 0.02, 0.0025);
 				i = i + 1;

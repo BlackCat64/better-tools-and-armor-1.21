@@ -40,7 +40,7 @@ public class CrystalliteShovelEmeraldProcedureProcedure {
 				&& !(entity instanceof Player _plr ? _plr.getAbilities().instabuild : false) && !entity.isShiftKeyDown()
 				&& (blockstate.is(BlockTags.create(ResourceLocation.parse("minecraft:sand"))) || blockstate.is(BlockTags.create(ResourceLocation.parse("c:gravels"))))) {
 			y_distance = 0;
-			for (int index233 = 0; index233 < 16; index233++) {
+			for (int _i1 = 0; _i1 < 16; _i1++) {
 				y_distance = y_distance + 1;
 				if (!((world.getBlockState(BlockPos.containing(x, y + y_distance, z))).getBlock() == blockstate.getBlock())) {
 					break;

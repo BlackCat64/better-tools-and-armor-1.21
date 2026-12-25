@@ -16,7 +16,7 @@ public class SonicBoomParticlesProcedure {
 		dy = (y2 - y) / distance;
 		dz = (z2 - z) / distance;
 		if (distance > 0) {
-			for (int index72 = 0; index72 < (int) Math.floor(distance); index72++) {
+			for (int _i1 = 0; _i1 < (int) Math.floor(distance); _i1++) {
 				if (world instanceof ServerLevel _level)
 					_level.sendParticles(ParticleTypes.SONIC_BOOM, (x + i * dx), (y + i * dy), (z + i * dz), 1, 0, 0, 0, 0);
 				i = i + 1;

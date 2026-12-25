@@ -62,8 +62,8 @@ public class CrystalliteHoePrismarineProcedureProcedure {
 				}
 				sx = -1;
 				sz = -1;
-				for (int index1488 = 0; index1488 < 3; index1488++) {
-					for (int index1489 = 0; index1489 < 3; index1489++) {
+				for (int _i1 = 0; _i1 < 3; _i1++) {
+					for (int _i2 = 0; _i2 < 3; _i2++) {
 						current = (world.getBlockState(BlockPos.containing(x + sx, y, z + sz)));
 						if (world.isEmptyBlock(BlockPos.containing(x + sx, y + 1, z + sz))) {
 							if (current.is(BlockTags.create(ResourceLocation.parse("better_tools:hoe_allowed_blocks"))) || current.is(BlockTags.create(ResourceLocation.parse("better_tools:farmland")))) {

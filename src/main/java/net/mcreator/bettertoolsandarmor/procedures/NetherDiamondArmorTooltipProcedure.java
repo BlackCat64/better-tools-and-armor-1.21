@@ -43,7 +43,7 @@ public class NetherDiamondArmorTooltipProcedure {
 			if (itemstack.is(ItemTags.create(ResourceLocation.parse("better_tools:upgraded_crystallite_armor")))) {
 				crystallite = true;
 			}
-			for (int index119 = 0; index119 < 4; index119++) {
+			for (int _i1 = 0; _i1 < 4; _i1++) {
 				if ((entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(new Object() {
 					public static EquipmentSlot armorSlotByIndex(int _slotindex) {
 						for (EquipmentSlot _slot : EquipmentSlot.values()) {

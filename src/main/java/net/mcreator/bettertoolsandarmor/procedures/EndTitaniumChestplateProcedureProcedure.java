@@ -46,11 +46,11 @@ public class EndTitaniumChestplateProcedureProcedure {
 			chance = 0.2;
 			chance = chance + (entity instanceof LivingEntity _livingEntity0 && _livingEntity0.getAttributes().hasAttribute(Attributes.LUCK) ? _livingEntity0.getAttribute(Attributes.LUCK).getValue() : 0) * 0.05;
 			if (!(sourceentity instanceof Player) && Math.random() <= chance) {
-				for (int index130 = 0; index130 < 40; index130++) {
+				for (int _i1 = 0; _i1 < 40; _i1++) {
 					rndx = sourceentity.getX() - 20 + Mth.nextInt(RandomSource.create(), 0, 40);
 					rndy = Math.max(-60, sourceentity.getY() - 20) + Mth.nextInt(RandomSource.create(), 0, 40);
 					rndz = sourceentity.getZ() - 20 + Mth.nextInt(RandomSource.create(), 0, 40);
-					for (int index131 = 0; index131 < 40; index131++) {
+					for (int _i2 = 0; _i2 < 40; _i2++) {
 						if (!(world.getBlockState(BlockPos.containing(rndx, rndy - 1, rndz)).canOcclude() && !world.getBlockState(BlockPos.containing(rndx, rndy, rndz)).canOcclude()
 								&& !world.getBlockState(BlockPos.containing(rndx, rndy + 1, rndz)).canOcclude())) {
 							rndy = rndy - 1;

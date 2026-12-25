@@ -12,11 +12,11 @@ public class RemoveCrystalliteClusterAirProcedure {
 		double sy = 0;
 		double sz = 0;
 		sx = -16;
-		for (int index55 = 0; index55 < 32; index55++) {
+		for (int _i1 = 0; _i1 < 32; _i1++) {
 			sy = -16;
-			for (int index56 = 0; index56 < 32; index56++) {
+			for (int _i2 = 0; _i2 < 32; _i2++) {
 				sz = -16;
-				for (int index57 = 0; index57 < 32; index57++) {
+				for (int _i3 = 0; _i3 < 32; _i3++) {
 					if ((world.getBlockState(BlockPos.containing(x + sx, y + sy, z + sz))).getBlock() == BetterToolsModBlocks.CRYSTALLITE_CLUSTER_AIR.get()) {
 						world.setBlock(BlockPos.containing(x + sx, y + sy, z + sz), Blocks.AIR.defaultBlockState(), 3);
 					}

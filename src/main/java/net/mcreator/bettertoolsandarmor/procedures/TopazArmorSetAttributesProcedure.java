@@ -42,7 +42,7 @@ public class TopazArmorSetAttributesProcedure {
 		BASE_CHANCE = 0.04;
 		CRYSTALLITE_CHANCE = 0.08;
 		if (entity instanceof LivingEntity _livingEntity0 && _livingEntity0.getAttributes().hasAttribute(BetterToolsModAttributes.LIGHTNING_THORNS_CHANCE) && !world.isClientSide()) {
-			for (int index352 = 0; index352 < 4; index352++) {
+			for (int _i1 = 0; _i1 < 4; _i1++) {
 				if ((entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(new Object() {
 					public static EquipmentSlot armorSlotByIndex(int _slotindex) {
 						for (EquipmentSlot _slot : EquipmentSlot.values()) {

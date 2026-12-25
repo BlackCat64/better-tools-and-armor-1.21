@@ -58,17 +58,17 @@ public class CrystallitePickaxeAmethystOreLocationProcedure {
 		if (entity.isShiftKeyDown() && tool.is(ItemTags.create(ResourceLocation.parse("better_tools:ore_echolocation_tools")))) {
 			found = false;
 			radius = 0;
-			for (int index1502 = 0; index1502 < 19; index1502++) {
+			for (int _i1 = 0; _i1 < 19; _i1++) {
 				radius = radius + 1;
 				if (radius == 1) {
 					repeats = 1;
 				}
 				sx = radius * (-1);
-				for (int index1503 = 0; index1503 < 2; index1503++) {
+				for (int _i2 = 0; _i2 < 2; _i2++) {
 					sy = radius * (-1);
-					for (int index1504 = 0; index1504 < (int) (radius * 2); index1504++) {
+					for (int _i3 = 0; _i3 < (int) (radius * 2); _i3++) {
 						sz = radius * (-1);
-						for (int index1505 = 0; index1505 < (int) (radius * 2); index1505++) {
+						for (int _i4 = 0; _i4 < (int) (radius * 2); _i4++) {
 							if ((world.getBlockState(BlockPos.containing(x + sx, y + sy, z + sz))).is(BlockTags.create(ResourceLocation.parse("better_tools:loot_blocks")))) {
 								found = true;
 								break;
@@ -89,14 +89,14 @@ public class CrystallitePickaxeAmethystOreLocationProcedure {
 					break;
 				}
 				sz = radius * (-1);
-				for (int index1506 = 0; index1506 < 2; index1506++) {
+				for (int _i2 = 0; _i2 < 2; _i2++) {
 					sx = 1 - radius;
 					if (radius > 1) {
 						repeats = (radius - 1) * 2;
 					}
-					for (int index1507 = 0; index1507 < (int) repeats; index1507++) {
+					for (int _i3 = 0; _i3 < (int) repeats; _i3++) {
 						sy = radius * (-1);
-						for (int index1508 = 0; index1508 < (int) (radius * 2); index1508++) {
+						for (int _i4 = 0; _i4 < (int) (radius * 2); _i4++) {
 							if ((world.getBlockState(BlockPos.containing(x + sx, y + sy, z + sz))).is(BlockTags.create(ResourceLocation.parse("better_tools:loot_blocks")))) {
 								found = true;
 								break;
@@ -117,17 +117,17 @@ public class CrystallitePickaxeAmethystOreLocationProcedure {
 					break;
 				}
 				sy = radius * (-1);
-				for (int index1509 = 0; index1509 < 2; index1509++) {
+				for (int _i2 = 0; _i2 < 2; _i2++) {
 					sx = 1 - radius;
 					if (radius > 1) {
 						repeats = (radius - 1) * 2;
 					}
-					for (int index1510 = 0; index1510 < (int) repeats; index1510++) {
+					for (int _i3 = 0; _i3 < (int) repeats; _i3++) {
 						sz = 1 - radius;
 						if (radius > 1) {
 							repeats = (radius - 1) * 2;
 						}
-						for (int index1511 = 0; index1511 < (int) repeats; index1511++) {
+						for (int _i4 = 0; _i4 < (int) repeats; _i4++) {
 							if ((world.getBlockState(BlockPos.containing(x + sx, y + sy, z + sz))).is(BlockTags.create(ResourceLocation.parse("better_tools:loot_blocks")))) {
 								found = true;
 								break;

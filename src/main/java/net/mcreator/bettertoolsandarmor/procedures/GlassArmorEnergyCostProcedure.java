@@ -13,7 +13,7 @@ public class GlassArmorEnergyCostProcedure {
 			return 0;
 		double i = 0;
 		double cost = 0;
-		for (int index58 = 0; index58 < 4; index58++) {
+		for (int _i1 = 0; _i1 < 4; _i1++) {
 			if ((entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(new Object() {
 				public static EquipmentSlot armorSlotByIndex(int _slotindex) {
 					for (EquipmentSlot _slot : EquipmentSlot.values()) {

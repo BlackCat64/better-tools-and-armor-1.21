@@ -68,7 +68,7 @@ public class GuardianStaffWaterPulseProcedure {
 				}
 			}
 		}
-		for (int index73 = 0; index73 < (int) (4 * Math.pow(range, 2)); index73++) {
+		for (int _i1 = 0; _i1 < (int) (4 * Math.pow(range, 2)); _i1++) {
 			vx = Math.random();
 			vy = Math.random();
 			vz = Math.random();

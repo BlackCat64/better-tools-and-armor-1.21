@@ -19,7 +19,7 @@ public class StandardEffectArmorEnergyCostProcedure {
 		double piece_cost = 0;
 		armor_pieces = EnergyVialActiveArmorPiecesProcedure.execute(entity, itemstack);
 		i = 0;
-		for (int index59 = 0; index59 < 4; index59++) {
+		for (int _i1 = 0; _i1 < 4; _i1++) {
 			if (i == 0 && !itemstack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getBoolean("boots_active")
 					|| i == 1 && !itemstack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getBoolean("leggings_active")
 					|| i == 2 && !itemstack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getBoolean("chestplate_active")

@@ -39,9 +39,9 @@ public class CrystalliteShovelSculkProcedureProcedure {
 				&& blockstate.is(BlockTags.create(ResourceLocation.parse("minecraft:mineable/shovel")))) {
 			if (entity.getXRot() > 40 || entity.getXRot() < -40) {
 				x_disp = -1;
-				for (int index918 = 0; index918 < 3; index918++) {
+				for (int _i1 = 0; _i1 < 3; _i1++) {
 					z_disp = -1;
-					for (int index919 = 0; index919 < 3; index919++) {
+					for (int _i2 = 0; _i2 < 3; _i2++) {
 						if (!(x_disp == 0 && y_disp == 0 && z_disp == 0)) {
 							if ((world.getBlockState(BlockPos.containing(x + x_disp, y, z + z_disp))).is(BlockTags.create(ResourceLocation.parse("minecraft:mineable/shovel")))) {
 								BreakBlockWithShovelProcedure.execute(world, x + x_disp, y, z + z_disp, entity, entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY);
@@ -53,9 +53,9 @@ public class CrystalliteShovelSculkProcedureProcedure {
 				}
 			} else if ((entity.getDirection()) == Direction.NORTH || (entity.getDirection()) == Direction.SOUTH) {
 				x_disp = -1;
-				for (int index920 = 0; index920 < 3; index920++) {
+				for (int _i1 = 0; _i1 < 3; _i1++) {
 					y_disp = -1;
-					for (int index921 = 0; index921 < 3; index921++) {
+					for (int _i2 = 0; _i2 < 3; _i2++) {
 						if (!(x_disp == 0 && y_disp == 0 && z_disp == 0)) {
 							if ((world.getBlockState(BlockPos.containing(x + x_disp, y + y_disp, z))).is(BlockTags.create(ResourceLocation.parse("minecraft:mineable/shovel")))) {
 								BreakBlockWithShovelProcedure.execute(world, x + x_disp, y + y_disp, z, entity, entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY);
@@ -67,9 +67,9 @@ public class CrystalliteShovelSculkProcedureProcedure {
 				}
 			} else if ((entity.getDirection()) == Direction.WEST || (entity.getDirection()) == Direction.EAST) {
 				z_disp = -1;
-				for (int index922 = 0; index922 < 3; index922++) {
+				for (int _i1 = 0; _i1 < 3; _i1++) {
 					y_disp = -1;
-					for (int index923 = 0; index923 < 3; index923++) {
+					for (int _i2 = 0; _i2 < 3; _i2++) {
 						if (!(x_disp == 0 && y_disp == 0 && z_disp == 0)) {
 							if ((world.getBlockState(BlockPos.containing(x, y + y_disp, z + z_disp))).is(BlockTags.create(ResourceLocation.parse("minecraft:mineable/shovel")))) {
 								BreakBlockWithShovelProcedure.execute(world, x, y + y_disp, z + z_disp, entity, entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY);

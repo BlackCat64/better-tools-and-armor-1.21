@@ -57,18 +57,18 @@ public class EarthCircletOreIlluminationProcedure {
 			}
 			radius = 24;
 			sx = radius * (-1);
-			for (int index42 = 0; index42 < (int) (radius * 2); index42++) {
+			for (int _i1 = 0; _i1 < (int) (radius * 2); _i1++) {
 				sy = radius * (-1);
-				for (int index43 = 0; index43 < (int) (radius * 2); index43++) {
+				for (int _i2 = 0; _i2 < (int) (radius * 2); _i2++) {
 					sz = radius * (-1);
-					for (int index44 = 0; index44 < (int) (radius * 2); index44++) {
+					for (int _i3 = 0; _i3 < (int) (radius * 2); _i3++) {
 						if ((world.getBlockState(BlockPos.containing(x + sx, y + sy, z + sz))).is(BlockTags.create(ResourceLocation.parse("c:ores")))) {
 							block_x = Math.floor(x) + sx + 0.5;
 							block_y = Math.floor(y) + sy + 0.5;
 							block_z = Math.floor(z) + sz + 0.5;
 							for (Direction directioniterator : Direction.values()) {
 								if (world.isEmptyBlock(BlockPos.containing(block_x + directioniterator.getStepX(), block_y + directioniterator.getStepY(), block_z + directioniterator.getStepZ()))) {
-									for (int index45 = 0; index45 < Mth.nextInt(RandomSource.create(), 1, 3); index45++) {
+									for (int _i4 = 0; _i4 < Mth.nextInt(RandomSource.create(), 1, 3); _i4++) {
 										world.addParticle((SimpleParticleType) (BetterToolsModParticleTypes.ORE_VISION_PARTICLE.get()), (block_x + (directioniterator.getStepX() == 0 ? Math.random() - 0.5 : directioniterator.getStepX() * 0.6)),
 												(block_y + (directioniterator.getStepY() == 0 ? Math.random() - 0.5 : directioniterator.getStepY() * 0.6)),
 												(block_z + (directioniterator.getStepZ() == 0 ? Math.random() - 0.5 : directioniterator.getStepZ() * 0.6)), 0, 0, 0);

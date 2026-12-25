@@ -60,11 +60,11 @@ public class CrystalliteClusterAirProcedureProcedure {
 				BetterToolsModVariables.MapVariables.get(world).crystallite_shimmer_timer = 200;
 				BetterToolsModVariables.MapVariables.get(world).markSyncDirty();
 				sx = -40;
-				for (int index36 = 0; index36 < 80; index36++) {
+				for (int _i1 = 0; _i1 < 80; _i1++) {
 					sy = -40;
-					for (int index37 = 0; index37 < 80; index37++) {
+					for (int _i2 = 0; _i2 < 80; _i2++) {
 						sz = -40;
-						for (int index38 = 0; index38 < 80; index38++) {
+						for (int _i3 = 0; _i3 < 80; _i3++) {
 							if (!found && (world.getBlockState(BlockPos.containing(x + sx, y + sy, z + sz))).getBlock() == BetterToolsModBlocks.CRYSTALLITE_CLUSTER_AIR.get()) {
 								found = true;
 								found_x = x + sx;
