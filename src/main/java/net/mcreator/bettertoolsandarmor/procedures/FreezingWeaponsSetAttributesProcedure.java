@@ -44,10 +44,6 @@ public class FreezingWeaponsSetAttributesProcedure {
 					time = 100;
 				}
 			}
-			if (IsInColdBiomeProcedure.execute(world, x, y, z)) {
-				chance = chance * 2;
-				time = time * ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.create(ResourceLocation.parse("better_tools:upgraded_crystallite_tools"))) ? 1.5 : 2);
-			}
 			if (entity instanceof LivingEntity _entity) {
 				_entity.getAttribute(BetterToolsModAttributes.ATTACK_FREEZE_CHANCE).removeModifier(ResourceLocation.parse("better_tools:freezing_weapons"));
 			}
@@ -55,6 +51,10 @@ public class FreezingWeaponsSetAttributesProcedure {
 				_entity.getAttribute(BetterToolsModAttributes.ATTACK_FREEZE_TIME).removeModifier(ResourceLocation.parse("better_tools:freezing_weapons"));
 			}
 			if (chance > 0) {
+				if (IsInColdBiomeProcedure.execute(world, x, y, z)) {
+					chance = chance * 2;
+					time = time * ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.create(ResourceLocation.parse("better_tools:upgraded_crystallite_tools"))) ? 1.5 : 2);
+				}
 				chance = chance + (entity instanceof LivingEntity _livingEntity9 && _livingEntity9.getAttributes().hasAttribute(Attributes.LUCK) ? _livingEntity9.getAttribute(Attributes.LUCK).getValue() : 0) * 0.05;
 				if (entity instanceof LivingEntity _entity) {
 					AttributeModifier modifier = new AttributeModifier(ResourceLocation.parse("better_tools:freezing_weapons"), chance, AttributeModifier.Operation.ADD_VALUE);
