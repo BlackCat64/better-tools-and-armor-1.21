@@ -30,8 +30,10 @@ public class SapphireArmorReduceFrozenTimeProcedure {
 	private static void execute(@Nullable Event event, LevelAccessor world, Entity entity) {
 		if (entity == null)
 			return;
+		boolean bracelet = false;
 		if (!world.isClientSide() && entity instanceof LivingEntity) {
-			if ((IsWearingArmorTagProcedure.execute(entity, "minecraft:freeze_immune_wearables") || HasCuriosItemEquippedProcedure.execute(world, entity, new ItemStack(BetterToolsModItems.ICY_BRACELET.get())))
+			bracelet = HasCuriosItemEquippedProcedure.execute(world, entity, new ItemStack(BetterToolsModItems.ICY_BRACELET.get()));
+			if ((IsWearingArmorTagProcedure.execute(entity, "minecraft:freeze_immune_wearables") || bracelet)
 					&& (entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(BetterToolsModMobEffects.FROZEN) ? _livEnt.getEffect(BetterToolsModMobEffects.FROZEN).getDuration() : 0) > 100) {
 				if (entity instanceof LivingEntity _entity)
 					_entity.removeEffect(BetterToolsModMobEffects.FROZEN);
@@ -39,7 +41,7 @@ public class SapphireArmorReduceFrozenTimeProcedure {
 				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
 					_entity.addEffect(new MobEffectInstance(BetterToolsModMobEffects.FROZEN, 100, 0, false, true));
 			}
-			if (HasCuriosItemEquippedProcedure.execute(world, entity, new ItemStack(BetterToolsModItems.ICY_BRACELET.get())) && !(entity instanceof LivingEntity _livEnt5 && _livEnt5.hasEffect(BetterToolsModMobEffects.FROZEN))) {
+			if (bracelet && !(entity instanceof LivingEntity _livEnt5 && _livEnt5.hasEffect(BetterToolsModMobEffects.FROZEN))) {
 				entity.setTicksFrozen(0);
 			}
 		}

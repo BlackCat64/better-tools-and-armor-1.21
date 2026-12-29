@@ -11,9 +11,10 @@ public class IsWearingArmorTagProcedure {
 	public static boolean execute(Entity entity, String tag) {
 		if (entity == null || tag == null)
 			return false;
-		return (entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(EquipmentSlot.FEET) : ItemStack.EMPTY).is(ItemTags.create(ResourceLocation.parse((tag).toLowerCase(java.util.Locale.ENGLISH))))
-				|| (entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(EquipmentSlot.LEGS) : ItemStack.EMPTY).is(ItemTags.create(ResourceLocation.parse((tag).toLowerCase(java.util.Locale.ENGLISH))))
-				|| (entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(EquipmentSlot.CHEST) : ItemStack.EMPTY).is(ItemTags.create(ResourceLocation.parse((tag).toLowerCase(java.util.Locale.ENGLISH))))
-				|| (entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(EquipmentSlot.HEAD) : ItemStack.EMPTY).is(ItemTags.create(ResourceLocation.parse((tag).toLowerCase(java.util.Locale.ENGLISH))));
+		return (entity instanceof LivingEntity _livEnt ? _livEnt.getArmorValue() : 0) > 0
+				&& ((entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(EquipmentSlot.FEET) : ItemStack.EMPTY).is(ItemTags.create(ResourceLocation.parse((tag).toLowerCase(java.util.Locale.ENGLISH))))
+						|| (entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(EquipmentSlot.LEGS) : ItemStack.EMPTY).is(ItemTags.create(ResourceLocation.parse((tag).toLowerCase(java.util.Locale.ENGLISH))))
+						|| (entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(EquipmentSlot.CHEST) : ItemStack.EMPTY).is(ItemTags.create(ResourceLocation.parse((tag).toLowerCase(java.util.Locale.ENGLISH))))
+						|| (entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(EquipmentSlot.HEAD) : ItemStack.EMPTY).is(ItemTags.create(ResourceLocation.parse((tag).toLowerCase(java.util.Locale.ENGLISH)))));
 	}
 }
