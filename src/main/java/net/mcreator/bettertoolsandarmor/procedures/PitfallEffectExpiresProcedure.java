@@ -14,5 +14,6 @@ public class PitfallEffectExpiresProcedure {
 			_entity.getAttribute(Attributes.MOVEMENT_SPEED).removeModifier(ResourceLocation.parse("better_tools:pitfall_effect"));
 		}
 		DeleteEntityMudBlockDisplayProcedure.execute(world, entity);
+		entity.getPersistentData().putString("pitfall_block_display", "");
 	}
 }

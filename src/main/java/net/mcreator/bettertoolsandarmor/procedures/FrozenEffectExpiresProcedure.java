@@ -13,15 +13,17 @@ public class FrozenEffectExpiresProcedure {
 	public static void execute(LevelAccessor world, Entity entity) {
 		if (entity == null)
 			return;
+		DeleteEntityIceBlockDisplayProcedure.execute(world, entity, true);
+		entity.getPersistentData().putString("frozen_block_display", "");
 		if (entity instanceof LivingEntity _entity) {
 			_entity.getAttribute(Attributes.MOVEMENT_SPEED).removeModifier(ResourceLocation.parse("better_tools:frozen_effect"));
 		}
-		if (entity instanceof LivingEntity _livingEntity1 && _livingEntity1.getAttributes().hasAttribute(Attributes.FLYING_SPEED)) {
+		if (entity instanceof LivingEntity _livingEntity2 && _livingEntity2.getAttributes().hasAttribute(Attributes.FLYING_SPEED)) {
 			if (entity instanceof LivingEntity _entity) {
 				_entity.getAttribute(Attributes.FLYING_SPEED).removeModifier(ResourceLocation.parse("better_tools:frozen_effect"));
 			}
 		}
-		if (entity instanceof LivingEntity _livingEntity3 && _livingEntity3.getAttributes().hasAttribute(Attributes.JUMP_STRENGTH)) {
+		if (entity instanceof LivingEntity _livingEntity4 && _livingEntity4.getAttributes().hasAttribute(Attributes.JUMP_STRENGTH)) {
 			if (entity instanceof LivingEntity _entity) {
 				_entity.getAttribute(Attributes.JUMP_STRENGTH).removeModifier(ResourceLocation.parse("better_tools:frozen_effect"));
 			}
