@@ -41,7 +41,7 @@ public class TopazArmorSetAttributesProcedure {
 		boolean crystallite_worn = false;
 		BASE_CHANCE = 0.04;
 		CRYSTALLITE_CHANCE = 0.08;
-		if (entity instanceof LivingEntity _livingEntity0 && _livingEntity0.getAttributes().hasAttribute(BetterToolsModAttributes.LIGHTNING_THORNS_CHANCE) && !world.isClientSide()) {
+		if ((world.getLevelData().getGameTime() + entity.getId()) % 4 == 0 && entity instanceof LivingEntity _livingEntity2 && _livingEntity2.getAttributes().hasAttribute(BetterToolsModAttributes.LIGHTNING_THORNS_CHANCE) && !world.isClientSide()) {
 			for (int _i1 = 0; _i1 < 4; _i1++) {
 				if ((entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(new Object() {
 					public static EquipmentSlot armorSlotByIndex(int _slotindex) {
@@ -75,14 +75,14 @@ public class TopazArmorSetAttributesProcedure {
 			if (armor_pieces == 4) {
 				chance = chance + (crystallite_worn ? CRYSTALLITE_CHANCE : BASE_CHANCE);
 			}
-			if (IsInThunderstormProcedure.execute(world, x, y, z, entity)) {
-				chance = chance * (crystallite_worn ? 1.5 : 2);
-			}
 			if (entity instanceof LivingEntity _entity) {
 				_entity.getAttribute(BetterToolsModAttributes.LIGHTNING_THORNS_CHANCE).removeModifier(ResourceLocation.parse("better_tools:topaz_armor"));
 			}
 			if (chance > 0) {
-				chance = chance + (entity instanceof LivingEntity _livingEntity7 && _livingEntity7.getAttributes().hasAttribute(Attributes.LUCK) ? _livingEntity7.getAttribute(Attributes.LUCK).getValue() : 0) * 0.05;
+				if (IsInThunderstormProcedure.execute(world, x, y, z, entity)) {
+					chance = chance * (crystallite_worn ? 1.5 : 2);
+				}
+				chance = chance + (entity instanceof LivingEntity _livingEntity9 && _livingEntity9.getAttributes().hasAttribute(Attributes.LUCK) ? _livingEntity9.getAttribute(Attributes.LUCK).getValue() : 0) * 0.05;
 				if (entity instanceof LivingEntity _entity) {
 					AttributeModifier modifier = new AttributeModifier(ResourceLocation.parse("better_tools:topaz_armor"), chance, AttributeModifier.Operation.ADD_VALUE);
 					if (!_entity.getAttribute(BetterToolsModAttributes.LIGHTNING_THORNS_CHANCE).hasModifier(modifier.id())) {

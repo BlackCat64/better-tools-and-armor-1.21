@@ -43,7 +43,7 @@ public class SapphireArmorSetAttributesProcedure {
 		boolean crystallite = false;
 		BASE_CHANCE = 0.04;
 		CRYSTALLITE_CHANCE = 0.08;
-		if (entity instanceof LivingEntity _livingEntity0 && _livingEntity0.getAttributes().hasAttribute(BetterToolsModAttributes.FREEZE_THORNS_CHANCE) && !world.isClientSide()) {
+		if ((world.getLevelData().getGameTime() + entity.getId()) % 4 == 0 && entity instanceof LivingEntity _livingEntity2 && _livingEntity2.getAttributes().hasAttribute(BetterToolsModAttributes.FREEZE_THORNS_CHANCE) && !world.isClientSide()) {
 			for (int _i1 = 0; _i1 < 4; _i1++) {
 				if ((entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(new Object() {
 					public static EquipmentSlot armorSlotByIndex(int _slotindex) {
@@ -78,10 +78,6 @@ public class SapphireArmorSetAttributesProcedure {
 			if (armor_pieces == 4) {
 				chance = chance + (crystallite ? CRYSTALLITE_CHANCE : BASE_CHANCE);
 			}
-			if (IsInColdBiomeProcedure.execute(world, x, y, z)) {
-				chance = chance * (crystallite ? 1.5 : 2);
-				time = time * (crystallite ? 1.5 : 2);
-			}
 			if (entity instanceof LivingEntity _entity) {
 				_entity.getAttribute(BetterToolsModAttributes.FREEZE_THORNS_CHANCE).removeModifier(ResourceLocation.parse("better_tools:sapphire_armor"));
 			}
@@ -89,7 +85,11 @@ public class SapphireArmorSetAttributesProcedure {
 				_entity.getAttribute(BetterToolsModAttributes.FREEZE_THORNS_TIME).removeModifier(ResourceLocation.parse("better_tools:sapphire_armor"));
 			}
 			if (chance > 0) {
-				chance = chance + (entity instanceof LivingEntity _livingEntity8 && _livingEntity8.getAttributes().hasAttribute(Attributes.LUCK) ? _livingEntity8.getAttribute(Attributes.LUCK).getValue() : 0) * 0.05;
+				if (IsInColdBiomeProcedure.execute(world, x, y, z)) {
+					chance = chance * (crystallite ? 1.5 : 2);
+					time = time * (crystallite ? 1.5 : 2);
+				}
+				chance = chance + (entity instanceof LivingEntity _livingEntity10 && _livingEntity10.getAttributes().hasAttribute(Attributes.LUCK) ? _livingEntity10.getAttribute(Attributes.LUCK).getValue() : 0) * 0.05;
 				if (HasCuriosItemEquippedProcedure.execute(world, entity, new ItemStack(BetterToolsModItems.ICY_BRACELET.get()))) {
 					chance = chance + 0.1;
 				}
